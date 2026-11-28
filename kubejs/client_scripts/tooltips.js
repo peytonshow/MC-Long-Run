@@ -181,8 +181,8 @@ ItemEvents.modifyTooltips(event => {
 
     addShiftTooltip('oreganized:lead_bolt', "A stronger, _crossbow-exclusive_ arrow. Must be held in your _offhand_ in order to be loaded.");
 
-    addShiftTooltip('vc_gliders:copper_upgrade', "Protects gliders from _extreme weather_.\n\nCan be applied at an _Anvil_.");
-    addShiftTooltip('vc_gliders:nether_upgrade', "Protects gliders from _extreme heat_.\n\nCan be applied at an _Anvil_.");
+    // addShiftTooltip('vc_gliders:copper_upgrade', "Protects gliders from _extreme weather_.\n\nCan be applied at an _Anvil_.");
+    // addShiftTooltip('vc_gliders:nether_upgrade', "Protects gliders from _extreme heat_.\n\nCan be applied at an _Anvil_.");
 
     addShiftTooltip('utopia:soul_token', "A piece of your presence in this world. Best to keep this very, very safe.");
 

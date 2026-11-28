@@ -304,61 +304,61 @@ ServerEvents.recipes(event => {
     }))
 
     // Gliders
-    replaceRecipe(event, { output: 'vc_gliders:paraglider_wood' },
-        () => event.shaped(Item.of('vc_gliders:paraglider_wood'), [
-            'AAA',
-            'BDB',
-            'CBC'
-        ], {
-            A: 'farmersdelight:canvas',
-            B: 'minecraft:stick',
-            C: '#utopia:twine',
-            D: 'minecraft:feather'
-    }))
-    replaceRecipe(event, { output: 'vc_gliders:paraglider_iron' },
-        () => event.shaped(Item.of('vc_gliders:paraglider_iron'), [
-            'AAA',
-            'BDB',
-            'CBC'
-        ], {
-            A: 'farmersdelight:canvas',
-            B: 'minecraft:iron_ingot',
-            C: '#c:chains',
-            D: 'minecraft:feather'
-    }))
-    replaceRecipe(event, { output: 'vc_gliders:paraglider_gold' },
-        () => event.shaped(Item.of('vc_gliders:paraglider_gold'), [
-            'AAA',
-            'BDB',
-            'CBC'
-        ], {
-            A: 'farmersdelight:canvas',
-            B: 'minecraft:gold_ingot',
-            C: '#c:chains',
-            D: 'minecraft:blaze_powder'
-    }))
-    replaceRecipe(event, { output: 'vc_gliders:paraglider_diamond' },
-        () => event.shaped(Item.of('vc_gliders:paraglider_diamond'), [
-            'AAA',
-            'CDC',
-            'BCB'
-        ], {
-            A: 'farmersdelight:canvas',
-            B: 'minecraft:feather',
-            C: 'minecraft:breeze_rod',
-            D: 'minecraft:diamond'
-    }))
-    replaceRecipe(event, { output: 'vc_gliders:paraglider_netherite' },
-        () => event.shaped(Item.of('vc_gliders:paraglider_netherite'), [
-            'AAA',
-            'CDC',
-            'BCB'
-        ], {
-            A: 'farmersdelight:canvas',
-            B: 'minecraft:blaze_powder',
-            C: 'minecraft:blaze_rod',
-            D: 'minecraft:netherite_scrap'
-    }))
+    // replaceRecipe(event, { output: 'vc_gliders:paraglider_wood' },
+    //     () => event.shaped(Item.of('vc_gliders:paraglider_wood'), [
+    //         'AAA',
+    //         'BDB',
+    //         'CBC'
+    //     ], {
+    //         A: 'farmersdelight:canvas',
+    //         B: 'minecraft:stick',
+    //         C: '#utopia:twine',
+    //         D: 'minecraft:feather'
+    // }))
+    // replaceRecipe(event, { output: 'vc_gliders:paraglider_iron' },
+    //     () => event.shaped(Item.of('vc_gliders:paraglider_iron'), [
+    //         'AAA',
+    //         'BDB',
+    //         'CBC'
+    //     ], {
+    //         A: 'farmersdelight:canvas',
+    //         B: 'minecraft:iron_ingot',
+    //         C: '#c:chains',
+    //         D: 'minecraft:feather'
+    // }))
+    // replaceRecipe(event, { output: 'vc_gliders:paraglider_gold' },
+    //     () => event.shaped(Item.of('vc_gliders:paraglider_gold'), [
+    //         'AAA',
+    //         'BDB',
+    //         'CBC'
+    //     ], {
+    //         A: 'farmersdelight:canvas',
+    //         B: 'minecraft:gold_ingot',
+    //         C: '#c:chains',
+    //         D: 'minecraft:blaze_powder'
+    // }))
+    // replaceRecipe(event, { output: 'vc_gliders:paraglider_diamond' },
+    //     () => event.shaped(Item.of('vc_gliders:paraglider_diamond'), [
+    //         'AAA',
+    //         'CDC',
+    //         'BCB'
+    //     ], {
+    //         A: 'farmersdelight:canvas',
+    //         B: 'minecraft:feather',
+    //         C: 'minecraft:breeze_rod',
+    //         D: 'minecraft:diamond'
+    // }))
+    // replaceRecipe(event, { output: 'vc_gliders:paraglider_netherite' },
+    //     () => event.shaped(Item.of('vc_gliders:paraglider_netherite'), [
+    //         'AAA',
+    //         'CDC',
+    //         'BCB'
+    //     ], {
+    //         A: 'farmersdelight:canvas',
+    //         B: 'minecraft:blaze_powder',
+    //         C: 'minecraft:blaze_rod',
+    //         D: 'minecraft:netherite_scrap'
+    // }))
 
     // Furnaces
     replaceRecipe(event, { output: 'minecraft:blast_furnace' },

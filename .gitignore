@@ -30,3 +30,4 @@
 *.bak
 *.tmp
 /kubejs/config
+config/spark/activity.json

@@ -246,14 +246,25 @@ StartupEvents.registry("armor_material", (event) => {
     // .toughness(1)
     // .knockbackResistance(0.0);
 
-    event.create('gilded_suit')
-    .defense({
-        chestplate: 2,
-        leggings: 1,
-        boots: 1
-    })
 
-    event.create('detective_suit')
+
+    event.create('studded')
+    .defense({
+        helmet: 3,
+        chestplate: 8,
+        leggings: 6,
+        boots: 3
+    })
+    .enchantmentValue(0)
+    .equipSound('minecraft:item.armor.equip_iron')
+    .repairIngredient(() => Ingredient.of('utopia:platinum_nugget'))
+    .toughness(3)
+    .knockbackResistance(0.30);
+
+
+
+
+    event.create('gilded_suit')
     .defense({
         chestplate: 2,
         leggings: 1,
@@ -262,7 +273,19 @@ StartupEvents.registry("armor_material", (event) => {
     .toughness(1)
     .enchantmentValue(0)
     .equipSound('minecraft:item.armor.equip_leather')
-    .repairIngredient(() => Ingredient.of('minecraft:string').or('minecraft:leather'))
+    .repairIngredient(() => Ingredient.of('minecraft:string'))
+    .knockbackResistance(0.30);
+
+    event.create('detective_suit')
+    .defense({
+        chestplate: 2,
+        leggings: 2,
+        boots: 1
+    })
+    .toughness(1)
+    .enchantmentValue(0)
+    .equipSound('minecraft:item.armor.equip_leather')
+    .repairIngredient(() => Ingredient.of('minecraft:string'))
     .knockbackResistance(0.25);
 
     event.create('robes')
@@ -274,15 +297,17 @@ StartupEvents.registry("armor_material", (event) => {
     .enchantmentValue(0)
     .equipSound('minecraft:item.armor.equip_leather')
     .repairIngredient(() => Ingredient.of('minecraft:string').or('minecraft:leather'))
-    .knockbackResistance(0.30);
+    .knockbackResistance(0.15);
 });
 
 StartupEvents.registry('item', event => {
     event.create('utopia:crown', 'helmet').texture('utopia:item/armor/crown').material('kubejs:crown')
     event.create('utopia:shattering_crown', 'helmet').texture('utopia:item/armor/shattering_crown').material('kubejs:shattered_crown')
 
-    // event.create('utopia:used_handcuffs', 'chestplate').texture('utopia:item/armor/used_handcuffs').material('kubejs:cuffs').maxDamage(150)
-    // event.create('utopia:used_shackles', 'boots').texture('utopia:item/armor/used_shackles').material('kubejs:cuffs').maxDamage(150)
+    event.create('utopia:studded_helmet', 'helmet').texture('utopia:item/armor/studded_helmet').material('kubejs:studded').maxDamage(182)
+    event.create('utopia:studded_chestplate', 'chestplate').texture('utopia:item/armor/studded_chestplate').material('kubejs:studded').maxDamage(216)
+    event.create('utopia:studded_leggings', 'leggings').texture('utopia:item/armor/studded_leggings').material('kubejs:studded').maxDamage(202)
+    event.create('utopia:studded_boots', 'boots').texture('utopia:item/armor/studded_boots').material('kubejs:studded').maxDamage(196)
     
     event.create('utopia:gilded_suit', 'chestplate').texture('utopia:item/armor/gilded_suit').material('kubejs:gilded_suit').maxDamage(120)
     event.create('utopia:gilded_pants', 'leggings').texture('utopia:item/armor/gilded_pants').material('kubejs:gilded_suit').maxDamage(150)

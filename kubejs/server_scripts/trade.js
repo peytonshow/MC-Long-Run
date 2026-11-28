@@ -102,7 +102,6 @@ const TRADES = {
         { level: 4, group: "mass", in1: ["x22 farmersdelight:rice_bag", "x22 supplementaries:sugar_cube"], trade: "x42 minecraft:emerald" },
         { level: 4, group: "mass", in1: ["x20 farmersdelight:cabbage_crate", "x20 farmersdelight:onion_crate"], trade: "x30 minecraft:emerald" },
 
-        // Golden crates contain gold (a metal), so these are only partly infinite
         { level: 5, group: "singleton", in1: "x1 quark:golden_apple_crate", trade: "x2 utopia:ruby" },
         { level: 5, group: "singleton", in1: "x4 quark:golden_carrot_crate", trade: "x12 minecraft:emerald_block" },
         { level: 5, group: "singleton", in1: "x20 quark:chorus_fruit_block", trade: "x32 minecraft:emerald" },
@@ -138,14 +137,14 @@ const TRADES = {
             },
         },
         { level: 2, group: "shipment", in1: "x8 minecraft:emerald", trade: "musketmod:cartridge" },
-        { level: 2, group: "mass", in1: "x3 minecraft:emerald", trade: "3x oreganized:lead_bolt" },
+        { level: 2, group: "mass", in1: "x3 minecraft:emerald", trade: "x3 oreganized:lead_bolt" },
         { level: 2, group: "shipment", in1: "x13 minecraft:emerald", trade: "minecraft:crossbow" },
 
         { level: 3, group: "shipment", in1: "x21 minecraft:emerald", trade: "x3 musketmod:cartridge" }, // 58 -> 20 for weaponsmiths
         {
             level: 3, group: "shipment", in1: "x5 minecraft:emerald",
             trade: {
-                random: [1, 2, 3, 4].map(level => ({ item: "minecraft:bow", enchants: { "minecraft:power": level } })),
+                random: [2, 3, 4].map(level => ({ item: "minecraft:bow", enchants: { "minecraft:power": level } })),
             },
         },
 
@@ -202,7 +201,7 @@ const TRADES = {
     ],
 
     fisherman: [
-        { level: 1, group: "shipment", in1: "minecraft:emerald", trade: "x5 minecraft:string" },
+        { level: 1, group: "shipment", in1: "minecraft:emerald", trade: "x6 minecraft:string" },
         { level: 1, group: "mass", in1: "x10 #minecraft:coals", trade: "minecraft:emerald" },
         { level: 1, group: "mass", in1: "minecraft:emerald", in2: "x6 minecraft:cod", trade: "x6 minecraft:cooked_cod" },
         { level: 1, group: "shipment", in1: "minecraft:emerald",
@@ -618,15 +617,15 @@ ServerEvents.loaded(event => {
 
 // Disables villager discounts.
 
-const Villager = Java.loadClass('net.minecraft.world.entity.npc.Villager')
+// const Villager = Java.loadClass('net.minecraft.world.entity.npc.Villager')
 
-ItemEvents.entityInteracted(event => {
-  const target = event.target
-  if (!(target instanceof Villager)) return
+// ItemEvents.entityInteracted(event => {
+//   const target = event.target
+//   if (!(target instanceof Villager)) return
 
-  const gossips = target.getGossips()
-  gossips.remove('major_positive') // cured zombie villager
-  gossips.remove('minor_positive') // repeated trading / gossip spread
-  gossips.remove('trading')        // per-trade reputation
-  // Negative gossip is left alone, so hitting villagers still raises prices.
-})
+//   const gossips = target.getGossips()
+//   gossips.remove('major_positive') // cured zombie villager
+//   gossips.remove('minor_positive') // repeated trading / gossip spread
+//   gossips.remove('trading')        // per-trade reputation
+//   // Negative gossip is left alone, so hitting villagers still raises prices.
+// })
