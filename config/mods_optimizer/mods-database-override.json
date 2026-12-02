@@ -1,6 +1,7 @@
 {
   "description": "Override entries from mods-database.json. This file is never modified automatically.",
   "server": [
+    "toofast",
     "structure_layout_optimizer",
     "lithostitched",
     "tectonic",
@@ -10,6 +11,9 @@
     "luckperms"
   ],
   "client": [
+    "rsls",
+    "gbf",
+    "badoptimizations",
     "sound_physics_perfected",
     "coolrain",
     "scribble",
@@ -33,6 +37,7 @@
     "smoothskies"
   ],
   "both": [
+    "create_bb",
     "krypton_fnp",
     "parcool-compatibilityaddon",
     "createlazytick",

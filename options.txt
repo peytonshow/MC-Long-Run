@@ -184,6 +184,8 @@ key_gui.xaero_toggle_tracked_players_on_map:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_in_world:key.keyboard.unknown
 key_gui.xaero_toggle_pac_chunk_claims:key.keyboard.unknown
 key_gnetum.config.keyMapping:key.keyboard.end
+key_key.smooth_freecam.toggle:key.keyboard.f6
+key_key.smooth_freecam.toggle_control:key.keyboard.1
 key_gui.xaero_open_map:key.keyboard.m
 key_gui.xaero_open_settings:key.keyboard.unknown
 key_gui.xaero_world_map_server_settings:key.keyboard.unknown
@@ -255,10 +257,6 @@ key_key.parcool.horizontal_wall_run:key.keyboard.unknown
 key_key.parcool.hide_in_block:key.keyboard.c
 key_key.parcool.open_setting_skilltree:key.keyboard.y
 key_key.parcool.enable:key.keyboard.unknown
-key_key.freecam.toggle:key.keyboard.f4
-key_key.freecam.playerControl:key.keyboard.unknown
-key_key.freecam.tripodReset:key.keyboard.unknown
-key_key.freecam.configGui:key.keyboard.unknown
 key_key.do_a_barrel_roll.toggle_enabled:key.keyboard.i
 key_key.do_a_barrel_roll.toggle_thrust:key.keyboard.unknown
 key_key.do_a_barrel_roll.open_config:key.keyboard.unknown

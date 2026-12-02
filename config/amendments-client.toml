@@ -145,7 +145,17 @@
 	#Shuts up the experimental settings warning screen
 	disable_experimental_warning = true
 
-	[misc.hotbar_slot_animation]
+	[misc.treading_water_swim]
+		#Players and humanoid mobs move their arms and legs like swimming when upright in water
+		enabled = true
+		#Spread legs a bit sideways while swimming upright
+		leg_splay = false
+
+[hotbar]
+	#Raises the hotbar by 2 pixels. could have issues with mods that add hotbar stuff
+	raise_bar = false
+
+	[hotbar.slot_animation]
 		#Makes the selected hotbar slot slide to its new position. Higher is faster, 0 for vanilla behavior
 		# Default: 2.5
 		# Range: 0.0 ~ 5.0
@@ -155,9 +165,3 @@
 		#Draws the sliding selection in front of or behind the items. AUTO puts it behind when the selection texture has a background
 		#Allowed Values: AUTO, FOREGROUND, BACKGROUND
 		layer = "AUTO"
-
-	[misc.treading_water_swim]
-		#Players and humanoid mobs move their arms and legs like swimming when upright in water
-		enabled = true
-		#Spread legs a bit sideways while swimming upright
-		leg_splay = false
