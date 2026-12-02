@@ -51,4 +51,4 @@ share_worldgen = true
 #Dimensions whose distant terrain this mod leaves to the Distant Horizons generator, by id, for example
 #["minecraft:the_end", "twilightforest:twilight_forest"]. That generator then draws its rough surface; for
 #real chunks turn on real_chunks_nearby too. Applies to terrain generated from then on.
-excluded_dimensions = []
+excluded_dimensions = ["utopia:capital"]
