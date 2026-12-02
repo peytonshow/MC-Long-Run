@@ -31,3 +31,4 @@
 *.tmp
 /kubejs/config
 config/spark/activity.json
+/config/worldedit/.archive-unpack
