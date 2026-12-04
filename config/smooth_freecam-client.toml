@@ -1,0 +1,20 @@
+#Base freecam max speed (spectator-like)
+# Default: 0.55
+# Range: 0.05 ~ 10.0
+moveSpeed = 0.45
+#Speed multiplier while holding sprint in freecam
+# Default: 2.5
+# Range: 1.0 ~ 10.0
+sprintMultiplier = 2.85
+#How quickly freecam reaches target speed (0.05 soft, 1.0 instant)
+# Default: 0.22
+# Range: 0.01 ~ 1.0
+acceleration = 0.15
+#How quickly freecam slows down when no keys are pressed (spectator glide)
+# Default: 0.18
+# Range: 0.01 ~ 1.0
+friction = 0.2
+#Duration of the smooth return to gameplay (ticks, 20 = 1 second)
+# Default: 15
+# Range: 1 ~ 200
+transitionTicks = 15

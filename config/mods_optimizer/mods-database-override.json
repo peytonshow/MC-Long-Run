@@ -11,6 +11,7 @@
     "luckperms"
   ],
   "client": [
+    "shulkerboxtooltip",
     "rsls",
     "gbf",
     "badoptimizations",
