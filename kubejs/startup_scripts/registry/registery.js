@@ -72,10 +72,14 @@ StartupEvents.registry('block', event => {
     .renderType('translucent')
     .notSolid()
     .fullBlock(false)
+    .tagBlock('minecraft:mineable/pickaxe')
+    .tagBlock('utopia:decor')
   event.create('utopia:sea_salt_block')
     .soundType('sand')
     .hardness(3)
     .resistance(5)
+    .tagBlock('minecraft:mineable/pickaxe')
+    .tagBlock('utopia:decor')
 
   // Moissanite
   event.create('utopia:moissanite_block')
