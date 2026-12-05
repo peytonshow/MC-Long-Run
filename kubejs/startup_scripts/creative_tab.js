@@ -37,7 +37,38 @@ StartupEvents.modifyCreativeTab('minecraft:combat', event => {
 })
 
 StartupEvents.modifyCreativeTab('minecraft:building_blocks', event => {
-  event.addAfter('minecraft:smooth_stone_slab', 'utopia:smooth_stone_stairs')
+  event.addAfter('minecraft:smooth_stone', 'utopia:smooth_stone_stairs')
+  event.addAfter('minecraft:smooth_stone_slab', 'utopia:smooth_stone_wall')
+
+
+  event.addAfter('minecraft:deepslate_tile_wall', [
+    'utopia:polished_flint',
+    'utopia:polished_flint_stairs',
+    'utopia:polished_flint_slab',
+    'utopia:polished_flint_wall'
+    ])
+    event.add([
+        'utopia:block_of_plastic',
+        'utopia:computanian',
+        'utopia:computer_block',
+        'utopia:computer_block_terminal',
+        'utopia:computer_block_coding',
+        'utopia:computer_block_data',
+        'utopia:computer_block_space',
+        'utopia:computer_block_badsignal',
+        'utopia:broken_computer',
+
+
+        'utopia:tan_block_of_plastic',
+        'utopia:tan_computanian',
+        'utopia:tan_computer_block',
+        'utopia:tan_computer_block_terminal',
+        'utopia:tan_computer_block_coding',
+        'utopia:tan_computer_block_data',
+        'utopia:tan_computer_block_space',
+        'utopia:tan_computer_block_badsignal',
+        'utopia:tan_broken_computer',
+    ])
 })
 
 StartupEvents.modifyCreativeTab('kubejs:kubejs', event => {

@@ -273,8 +273,6 @@ ServerEvents.recipes(event => {
         ], 'minecraft:sugar_cane')
     )
 
-    event.shapeless(Item.of('utopia:letter_of_invitation'), ['minecraft:writable_book','minecraft:diamond','minecraft:diamond'])
-
     // Replace minecraft:copper_nugget with create:copper_nugget in all recipe inputs
     // SUPER IMPORTANT i think. actually i have no idea
     event.replaceInput({}, 'minecraft:copper_nugget', 'create:copper_nugget')
@@ -302,63 +300,6 @@ ServerEvents.recipes(event => {
             A: 'minecraft:netherite_scrap',
             B: 'quark:redstone_randomizer'
     }))
-
-    // Gliders
-    // replaceRecipe(event, { output: 'vc_gliders:paraglider_wood' },
-    //     () => event.shaped(Item.of('vc_gliders:paraglider_wood'), [
-    //         'AAA',
-    //         'BDB',
-    //         'CBC'
-    //     ], {
-    //         A: 'farmersdelight:canvas',
-    //         B: 'minecraft:stick',
-    //         C: '#utopia:twine',
-    //         D: 'minecraft:feather'
-    // }))
-    // replaceRecipe(event, { output: 'vc_gliders:paraglider_iron' },
-    //     () => event.shaped(Item.of('vc_gliders:paraglider_iron'), [
-    //         'AAA',
-    //         'BDB',
-    //         'CBC'
-    //     ], {
-    //         A: 'farmersdelight:canvas',
-    //         B: 'minecraft:iron_ingot',
-    //         C: '#c:chains',
-    //         D: 'minecraft:feather'
-    // }))
-    // replaceRecipe(event, { output: 'vc_gliders:paraglider_gold' },
-    //     () => event.shaped(Item.of('vc_gliders:paraglider_gold'), [
-    //         'AAA',
-    //         'BDB',
-    //         'CBC'
-    //     ], {
-    //         A: 'farmersdelight:canvas',
-    //         B: 'minecraft:gold_ingot',
-    //         C: '#c:chains',
-    //         D: 'minecraft:blaze_powder'
-    // }))
-    // replaceRecipe(event, { output: 'vc_gliders:paraglider_diamond' },
-    //     () => event.shaped(Item.of('vc_gliders:paraglider_diamond'), [
-    //         'AAA',
-    //         'CDC',
-    //         'BCB'
-    //     ], {
-    //         A: 'farmersdelight:canvas',
-    //         B: 'minecraft:feather',
-    //         C: 'minecraft:breeze_rod',
-    //         D: 'minecraft:diamond'
-    // }))
-    // replaceRecipe(event, { output: 'vc_gliders:paraglider_netherite' },
-    //     () => event.shaped(Item.of('vc_gliders:paraglider_netherite'), [
-    //         'AAA',
-    //         'CDC',
-    //         'BCB'
-    //     ], {
-    //         A: 'farmersdelight:canvas',
-    //         B: 'minecraft:blaze_powder',
-    //         C: 'minecraft:blaze_rod',
-    //         D: 'minecraft:netherite_scrap'
-    // }))
 
     // Furnaces
     replaceRecipe(event, { output: 'minecraft:blast_furnace' },
@@ -396,7 +337,17 @@ ServerEvents.recipes(event => {
             A: '#utopia:burlap'
     }))
 
-    event.shapeless('4x nirvana:hemp', '#utopia:burlap')
+    // Fiber
+    replaceRecipe(event, { output: 'farmersdelight:canvas'},
+        () => event.shaped(
+            Item.of('farmersdelight:canvas')
+            ,[
+            'AA ',
+            'AA ',
+            '   '
+        ], {
+            A: '#supplementaries:straw'
+    }))
     replaceRecipe(event, { output: 'nirvana:woven_burlap' },
         () => event.shaped(Item.of('nirvana:woven_burlap'), [
             'AA ',
@@ -405,6 +356,24 @@ ServerEvents.recipes(event => {
         ], {
             A: 'nirvana:hemp'
     }))
+    replaceRecipe(event, { output: 'minecraft:scaffolding' },
+        () => event.shaped('6x minecraft:scaffolding', [
+            'ABA',
+            'A A',
+            'A A'
+        ], {
+            A: 'minecraft:bamboo',
+            B: ['farmersdelight:canvas','minecraft:paper']
+    }))
+    event.shapeless('4x nirvana:hemp', '#utopia:burlap')
+
+    // Book
+    event.shapeless(Item.of('utopia:letter_of_invitation'), ['minecraft:writable_book','minecraft:diamond','minecraft:diamond'])
+    replaceRecipe(event, { output: 'minecraft:book' },
+        () => event.shapeless(
+            Item.of('minecraft:book'), 
+            ['minecraft:paper','minecraft:paper','minecraft:paper', ['minecraft:leather', 'create:cardboard', 'farmersdelight:canvas'],'minecraft:string']
+    ))
 
     // Food
     event.replaceInput({}, '#c:doughs', '#c:foods/dough')
@@ -418,19 +387,6 @@ ServerEvents.recipes(event => {
         CreateItem.of('farmersdelight:rice_panicle', 0.1),
         CreateItem.of('minecraft:beetroot_seeds', 0.04),
     ], 'utopia:mixed_seeds')
-    // const tiers = {
-    //     'utopia:seed_common': 0.5,
-    //     'utopia:seed_uncommon': 0.25,
-    //     'utopia:seed_rare': 0.1,
-    //     'utopia:seed_epic': 0.04
-    // }
-
-    // const results = []
-    // for (const tag in tiers) {
-    //     Ingredient.of('#' + tag).itemIds.forEach(id => results.push({ item: id, chance: tiers[tag] }))
-    // }
-    // cuttingMulti(event, 'utopia:mixed_seeds', 'minecraft:brush', results)
-
     replaceRecipe(event, { input: 'farmersdelight:pumpkin_slice', output: 'minecraft:pumpkin_pie'},
         () => event.shaped(
             Item.of('minecraft:pumpkin_pie')
@@ -454,20 +410,15 @@ ServerEvents.recipes(event => {
         ], {
             A: 'farmersdelight:pumpkin_slice'
     }))
-    replaceRecipe(event, { output: 'farmersdelight:canvas'},
-        () => event.shaped(
-            Item.of('farmersdelight:canvas')
-            ,[
-            'AA ',
-            'AA ',
-            '   '
-        ], {
-            A: '#supplementaries:straw'
-    }))
     replaceRecipe(event, { input: 'minecraft:pumpkin', output: 'farmersdelight:pumpkin_slice' },
         () => cutting(event, 'minecraft:pumpkin', 'farmersdelight:pumpkin_slice', 9,
             { type: 'farmersdelight:item_ability', action: 'axe_dig' })
     )
+    replaceRecipe(event, { output: 'create:dough', type: 'minecraft:crafting_shapeless'},
+        () => event.shapeless(Item.of('create:dough'), ['minecraft:water_bucket', 'create:wheat_flour']).keepIngredient('minecraft:water_bucket')
+    )
+
+    // Ware
     replaceRecipe(event, { output: 'brewinandchewin:heating_cask' },
         () => event.shaped(
             Item.of('brewinandchewin:heating_cask')
@@ -494,9 +445,6 @@ ServerEvents.recipes(event => {
             C: '#minecraft:wooden_slabs',
             D: 'minecraft:packed_ice'
     }))
-    replaceRecipe(event, { output: 'create:dough', type: 'minecraft:crafting_shapeless'},
-        () => event.shapeless(Item.of('create:dough'), ['minecraft:water_bucket', 'create:wheat_flour']).keepIngredient('minecraft:water_bucket')
-    )
 
     // Create SU Sources
     replaceRecipe(event, [

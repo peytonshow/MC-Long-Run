@@ -21,11 +21,11 @@
 	packageEntityWarningThreshold = 200
 
 	[optimizations.divingBoots]
-		#Avoids creating empty persistent data for entities without HeavyBoots and skips redundant marker writes/removals.
+		#Avoids creating empty persistent data for entities without HeavyBoots.
 		enabled = true
 
 	[optimizations.spoutRecipeCache]
-		#Caches bounded per-spout official Create filling recipe lookups. Generic capability-based filling remains uncached.
+		#Caches standard non-sequenced filling recipe candidates by item. Fluid tests and external capabilities stay live.
 		enabled = true
 		#Maximum bounded cache entries stored per spout.
 		# Default: 4
@@ -33,7 +33,7 @@
 		maxEntriesPerSpout = 4
 
 	[optimizations.processingRecipeMemoization]
-		#Enables one-tick memoization for Basin and Mechanical Crafter recipe lookup windows.
+		#Legacy setting retained for existing configs. Basin and Crafter recipe checks always run in Create.
 		enabled = true
 
 	[optimizations.belts]
@@ -49,5 +49,5 @@
 		fastRejectFullHandInsertions = true
 
 	[optimizations.experimentalPackages]
-		#Reserved for future PackageEntity behavior experiments. Kept disabled by default; current V1.1 logic is diagnostic-only.
+		#Reserved config key with no gameplay effect. Package monitoring follows diagnostics.enabled.
 		enabled = false

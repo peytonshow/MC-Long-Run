@@ -255,20 +255,30 @@ ServerEvents.recipes(event => {
     // Cheapen all cosmetic templates
     event.forEachRecipe({ type: 'minecraft:crafting_shaped', output: '#minecraft:trim_templates' }, recipe => {
         let keys = recipe.json.get('key')
- 
+
         if (keys && keys.has('C') && keys.has('S')) {
+            let result = recipe.originalRecipeResult
+            let c = keys.get('C')
+            let s = keys.get('S')
+
             event.remove({ id: recipe.getId() })
- 
-            event.shaped(recipe.originalRecipeResult, [
+
+            event.shaped(result, [
                 'CSC',
                 'C#C',
                 'CCC'
             ], {
-                'C': keys.get('C'),
-                'S': keys.get('S'),
+                'C': c,
+                'S': s,
                 '#': '#utopia:diamonds'
             })
-        }
-    })
+
+            event.smithing(
+                result,
+                c,
+                s,
+                '#utopia:diamonds'
+            )
+    }   })
 })
  
