@@ -1,0 +1,8 @@
+{
+  "id": "quark:ancient_tome",
+  "name": "Ancient Tome",
+  "type": "remi:group",
+  "contents": [
+    "quark:ancient_tome"
+  ]
+}

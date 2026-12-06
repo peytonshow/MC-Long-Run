@@ -88,7 +88,7 @@ const USES_BY_GROUP = { mass: 18, shipment: 8, singleton: 3, legendary: 1 };
 
 const TRADES = {
     farmer: [
-        { level: 1, group: "mass", in1: ["x2 minecraft:hay_block", "x2 supplementaries:flax_block"], trade: "x2 minecraft:emerald" },
+        { level: 1, group: "mass", in1: "x2 minecraft:hay_block", trade: "x2 minecraft:emerald" },
         { level: 1, group: "mass", in1: ["x2 farmersdelight:potato_crate", "x2 farmersdelight:straw_bale"], trade: "minecraft:emerald" },
 
         { level: 2, group: "mass", in1: ["x4 farmersdelight:carrot_crate", "x4 farmersdelight:tomato_crate"], trade: "x6 minecraft:emerald" },

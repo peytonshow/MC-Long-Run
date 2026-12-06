@@ -1,0 +1,8 @@
+{
+  "id": "unusual_furniture:chair",
+  "name": "Chairs",
+  "type": "remi:group",
+  "contents": [
+    "#unusual_furniture:chair"
+  ]
+}

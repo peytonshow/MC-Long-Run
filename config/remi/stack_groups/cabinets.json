@@ -1,0 +1,8 @@
+{
+  "id": "farmersdelight:cabinets",
+  "name": "Cabinets",
+  "type": "remi:group",
+  "contents": [
+    "#farmersdelight:cabinets"
+  ]
+}

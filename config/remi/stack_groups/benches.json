@@ -1,0 +1,8 @@
+{
+  "id": "utopia:benches",
+  "name": "Benches",
+  "type": "remi:group",
+  "contents": [
+    "#utopia:benches"
+  ]
+}

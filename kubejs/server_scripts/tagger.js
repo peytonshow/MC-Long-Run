@@ -1,29 +1,3 @@
-// ServerEvents.tags('item', event => {
-//     // Seeds
-//     event.add('utopia:seed_common', [
-//             'minecraft:wheat_seeds'
-//     ] )
-
-//     event.add('utopia:seed_uncommon', [
-//             'supplementaries:flax_seeds',
-//             'farmersdelight:tomato_seeds',
-//             'farmersdelight:cabbage_seeds',
-//     ] )
-
-//     event.add('utopia:seed_rare', [
-//             'minecraft:pumpkin_seeds',
-//             'farmersdelight:rice_panicle',
-//             'farmersdelight:onion',
-//     ] )
-
-//     event.add('utopia:seed_epic', [
-//             'minecraft:beetroot_seeds',
-//             'minecraft:potato',
-//             'minecraft:carrot',
-//     ] )
-
-// })
-
 ServerEvents.tags('item', event => {
     const addBill = (item) => {
         event.add('utopia:bills', item)
@@ -33,6 +7,17 @@ ServerEvents.tags('item', event => {
         event.add('utopia:coins', item)
         event.add('utopia:currency', item)
     };
+
+    const colors = [
+        'white', 'light_gray', 'gray', 'black',
+        'brown', 'red', 'orange', 'yellow',
+        'lime', 'green', 'cyan', 'light_blue',
+        'blue', 'purple', 'magenta', 'pink'
+    ]
+
+    colors.forEach(color => {
+        event.add('utopia:waxed_concrete_powder', `oreganized:waxed_${color}_concrete_powder`)
+    })
 
     // event.removeAllTagsFrom('utopia:used_handcuffs')
     // event.removeAllTagsFrom('utopia:used_shackles')
@@ -46,6 +31,9 @@ ServerEvents.tags('item', event => {
 
     
     event.add('c:hidden_from_recipe_viewers', 'artifacts:artifacts')
+
+    event.add('minecraft:stairs', '#minecraft:concrete_stairs')
+    event.add('minecraft:slabs', '#minecraft:concrete_slabs')
 
     const makeKindaNotSword = (item) => {
         event.removeAllTagsFrom(item)
@@ -276,9 +264,229 @@ ServerEvents.tags('item', event => {
         'supplementaries:soap',
         'utopia:beaker_bleach'
     ])
+
+    event.add('utopia:table_lamps', [
+        'unusual_furniture:white_table_lamp',
+        'unusual_furniture:orange_table_lamp',
+        'unusual_furniture:magenta_table_lamp',
+        'unusual_furniture:light_blue_table_lamp',
+        'unusual_furniture:yellow_table_lamp',
+        'unusual_furniture:lime_table_lamp',
+        'unusual_furniture:pink_table_lamp',
+        'unusual_furniture:gray_table_lamp',
+        'unusual_furniture:light_gray_table_lamp',
+        'unusual_furniture:cyan_table_lamp',
+        'unusual_furniture:purple_table_lamp',
+        'unusual_furniture:blue_table_lamp',
+        'unusual_furniture:brown_table_lamp',
+        'unusual_furniture:green_table_lamp',
+        'unusual_furniture:red_table_lamp',
+        'unusual_furniture:black_table_lamp'
+    ])
+
+    event.add('utopia:sofas', [
+        'unusual_furniture:white_sofa',
+        'unusual_furniture:orange_sofa',
+        'unusual_furniture:magenta_sofa',
+        'unusual_furniture:light_blue_sofa',
+        'unusual_furniture:yellow_sofa',
+        'unusual_furniture:lime_sofa',
+        'unusual_furniture:pink_sofa',
+        'unusual_furniture:gray_sofa',
+        'unusual_furniture:light_gray_sofa',
+        'unusual_furniture:cyan_sofa',
+        'unusual_furniture:purple_sofa',
+        'unusual_furniture:blue_sofa',
+        'unusual_furniture:brown_sofa',
+        'unusual_furniture:green_sofa',
+        'unusual_furniture:red_sofa',
+        'unusual_furniture:black_sofa'
+    ])
+
+    event.add('utopia:ceiling_lamps', [
+        'unusual_furniture:copper_ceiling_lamp',
+        'unusual_furniture:oak_ceiling_lamp',
+        'unusual_furniture:spruce_ceiling_lamp',
+        'unusual_furniture:birch_ceiling_lamp',
+        'unusual_furniture:jungle_ceiling_lamp',
+        'unusual_furniture:acacia_ceiling_lamp',
+        'unusual_furniture:dark_oak_ceiling_lamp',
+        'unusual_furniture:mangrove_ceiling_lamp',
+        'unusual_furniture:cherry_ceiling_lamp',
+        'unusual_furniture:pale_oak_ceiling_lamp',
+        'unusual_furniture:poplar_ceiling_lamp',
+        'unusual_furniture:bamboo_ceiling_lamp',
+        'unusual_furniture:crimson_ceiling_lamp',
+        'unusual_furniture:warped_ceiling_lamp'
+    ])
+
+    event.add('utopia:tables', [
+        'unusual_furniture:oak_table',
+        'unusual_furniture:spruce_table',
+        'unusual_furniture:birch_table',
+        'unusual_furniture:jungle_table',
+        'unusual_furniture:acacia_table',
+        'unusual_furniture:dark_oak_table',
+        'unusual_furniture:mangrove_table',
+        'unusual_furniture:cherry_table',
+        'unusual_furniture:pale_oak_table',
+        'unusual_furniture:poplar_table',
+        'unusual_furniture:bamboo_table',
+        'unusual_furniture:crimson_table',
+        'unusual_furniture:warped_table',
+        'unusual_furniture:industrial_table'
+    ])
+
+    event.add('utopia:chocolate_candies', [
+        'create_confectionery:chocolate_candy',
+        'create_confectionery:chocolate_candy_1',
+        'create_confectionery:chocolate_candy_2',
+        'create_confectionery:chocolate_candy_3',
+        'create_confectionery:black_chocolate_candy',
+        'create_confectionery:black_chocolate_candy_1',
+        'create_confectionery:black_chocolate_candy_2',
+        'create_confectionery:black_chocolate_candy_3',
+        'create_confectionery:white_chocolate_candy',
+        'create_confectionery:white_chocolate_candy_1',
+        'create_confectionery:white_chocolate_candy_2',
+        'create_confectionery:white_chocolate_candy_3',
+        'create_confectionery:ruby_chocolate_candy',
+        'create_confectionery:ruby_chocolate_candy_1',
+        'create_confectionery:ruby_chocolate_candy_2',
+        'create_confectionery:ruby_chocolate_candy_3'
+    ])
+
+    event.add('utopia:chocolate_blocks', [
+        'create_confectionery:chocolate_bricks',
+        'create_confectionery:chocolate_bricks_stairs',
+        'create_confectionery:chocolate_bricks_slab',
+        'create_confectionery:black_chocolate_bricks',
+        'create_confectionery:black_chocolate_bricks_stairs',
+        'create_confectionery:black_chocolate_bricks_slab',
+        'create_confectionery:white_chocolate_bricks',
+        'create_confectionery:white_chocolate_bricks_stairs',
+        'create_confectionery:white_chocolate_bricks_slab',
+        'create_confectionery:ruby_chocolate_bricks',
+        'create_confectionery:ruby_chocolate_brick_stairs',
+        'create_confectionery:ruby_chocolate_brick_slab',
+        'create_confectionery:caramel_bricks',
+        'create_confectionery:caramel_bricks_stairs',
+        'create_confectionery:caramel_bricks_slab'
+    ])
+
+    event.add('utopia:gingerbread_blocks', [
+        'create_confectionery:gingerbread_block',
+        'create_confectionery:gingerbread_stairs',
+        'create_confectionery:gingerbread_slab',
+        'create_confectionery:gingerbreak_bricks',
+        'create_confectionery:gingerbread_brick_stairs',
+        'create_confectionery:gingerbread_brick_slab'
+    ])
+
+    event.add('utopia:coffee_tables', [
+        'unusual_furniture:oak_coffee_table',
+        'unusual_furniture:spruce_coffee_table',
+        'unusual_furniture:birch_coffee_table',
+        'unusual_furniture:jungle_coffee_table',
+        'unusual_furniture:acacia_coffee_table',
+        'unusual_furniture:dark_oak_coffee_table',
+        'unusual_furniture:mangrove_coffee_table',
+        'unusual_furniture:cherry_coffee_table',
+        'unusual_furniture:pale_oak_coffee_table',
+        'unusual_furniture:poplar_coffee_table',
+        'unusual_furniture:bamboo_coffee_table',
+        'unusual_furniture:crimson_coffee_table',
+        'unusual_furniture:warped_coffee_table',
+        'unusual_furniture:industrial_coffee_table'
+    ])
+
+    event.add('utopia:carts', [
+    'astikorcartsredux:oak_supply_cart',
+    'astikorcartsredux:spruce_supply_cart',
+    'astikorcartsredux:birch_supply_cart',
+    'astikorcartsredux:jungle_supply_cart',
+    'astikorcartsredux:acacia_supply_cart',
+    'astikorcartsredux:dark_oak_supply_cart',
+    'astikorcartsredux:mangrove_supply_cart',
+    'astikorcartsredux:cherry_supply_cart',
+    'astikorcartsredux:pale_oak_supply_cart',
+    'astikorcartsredux:poplar_supply_cart',
+    'astikorcartsredux:bamboo_supply_cart',
+    'astikorcartsredux:crimson_supply_cart',
+    'astikorcartsredux:warped_supply_cart',
+    'astikorcartsredux:oak_hand_cart',
+    'astikorcartsredux:spruce_hand_cart',
+    'astikorcartsredux:birch_hand_cart',
+    'astikorcartsredux:jungle_hand_cart',
+    'astikorcartsredux:acacia_hand_cart',
+    'astikorcartsredux:dark_oak_hand_cart',
+    'astikorcartsredux:mangrove_hand_cart',
+    'astikorcartsredux:cherry_hand_cart',
+    'astikorcartsredux:pale_oak_hand_cart',
+    'astikorcartsredux:poplar_hand_cart',
+    'astikorcartsredux:bamboo_hand_cart',
+    'astikorcartsredux:crimson_hand_cart',
+    'astikorcartsredux:warped_hand_cart',
+    'astikorcartsredux:oak_animal_cart',
+    'astikorcartsredux:spruce_animal_cart',
+    'astikorcartsredux:birch_animal_cart',
+    'astikorcartsredux:jungle_animal_cart',
+    'astikorcartsredux:acacia_animal_cart',
+    'astikorcartsredux:dark_oak_animal_cart',
+    'astikorcartsredux:mangrove_animal_cart',
+    'astikorcartsredux:cherry_animal_cart',
+    'astikorcartsredux:pale_oak_animal_cart',
+    'astikorcartsredux:poplar_animal_cart',
+    'astikorcartsredux:bamboo_animal_cart',
+    'astikorcartsredux:crimson_animal_cart',
+    'astikorcartsredux:warped_animal_cart',
+    'astikorcartsredux:oak_plow',
+    'astikorcartsredux:spruce_plow',
+    'astikorcartsredux:birch_plow',
+    'astikorcartsredux:jungle_plow',
+    'astikorcartsredux:acacia_plow',
+    'astikorcartsredux:dark_oak_plow',
+    'astikorcartsredux:mangrove_plow',
+    'astikorcartsredux:cherry_plow',
+    'astikorcartsredux:pale_oak_plow',
+    'astikorcartsredux:poplar_plow',
+    'astikorcartsredux:bamboo_plow',
+    'astikorcartsredux:crimson_plow',
+    'astikorcartsredux:warped_plow',
+    'astikorcartsredux:oak_reaper',
+    'astikorcartsredux:spruce_reaper',
+    'astikorcartsredux:birch_reaper',
+    'astikorcartsredux:jungle_reaper',
+    'astikorcartsredux:acacia_reaper',
+    'astikorcartsredux:dark_oak_reaper',
+    'astikorcartsredux:mangrove_reaper',
+    'astikorcartsredux:cherry_reaper',
+    'astikorcartsredux:pale_oak_reaper',
+    'astikorcartsredux:poplar_reaper',
+    'astikorcartsredux:bamboo_reaper',
+    'astikorcartsredux:crimson_reaper',
+    'astikorcartsredux:warped_reaper',
+    'astikorcartsredux:oak_seed_drill',
+    'astikorcartsredux:spruce_seed_drill',
+    'astikorcartsredux:birch_seed_drill',
+    'astikorcartsredux:jungle_seed_drill',
+    'astikorcartsredux:acacia_seed_drill',
+    'astikorcartsredux:dark_oak_seed_drill',
+    'astikorcartsredux:mangrove_seed_drill',
+    'astikorcartsredux:cherry_seed_drill',
+    'astikorcartsredux:pale_oak_seed_drill',
+    'astikorcartsredux:poplar_seed_drill',
+    'astikorcartsredux:bamboo_seed_drill',
+    'astikorcartsredux:crimson_seed_drill',
+    'astikorcartsredux:warped_seed_drill'
+  ])
 })
 
 ServerEvents.tags('block', event => {
+
+    // mod author may be dyslexic (or nobody ever noticed because nobody uses this tag)
+    event.add('unusual_furniture:carved_planks', '#unusual_furniture:craved_planks')
+
     const makeImmovable = (item) => {
         event.add('create:non_movable', item)
         event.add('minecraft:dragon_immune', item)

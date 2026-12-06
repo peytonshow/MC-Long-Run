@@ -1,0 +1,8 @@
+{
+  "id": "supplementaries:flags",
+  "name": "Flags",
+  "type": "remi:group",
+  "contents": [
+    "#supplementaries:flags"
+  ]
+}

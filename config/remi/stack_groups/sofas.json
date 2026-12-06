@@ -1,0 +1,8 @@
+{
+  "id": "utopia:sofas",
+  "name": "Sofas",
+  "type": "remi:group",
+  "contents": [
+    "#utopia:sofas"
+  ]
+}

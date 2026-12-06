@@ -1,0 +1,61 @@
+#If enabled, hides the config button from the backpack screen
+hideConfigButton = false
+#The alignment of the buttons in the backpack inventory screen
+#Allowed Values: LEFT, RIGHT
+buttonAlignment = "RIGHT"
+
+	#Control sounds triggered by guns
+	[client.sounds]
+		#If true, a sound will play when you successfully hit a headshot on a entity with a gun
+		playSoundWhenHeadshot = true
+		#The sound to play when a headshot occurs
+		headshotSound = "minecraft:entity.player.attack.knockback"
+		#If true, a sound will play when you successfully hit a critical on a entity with a gun
+		playSoundWhenCritical = true
+		#The sound to play when a critical occurs
+		criticalSound = "minecraft:entity.player.attack.crit"
+		#The maximum distance impact sounds from bullet can be heard
+		# Default: 32.0
+		# Range: 0.0 ~ 32.0
+		impactSoundDistance = 32.0
+
+	#Configuration for display related options
+	[client.display]
+		#If true, uses the old animation poses for weapons. This is only for nostalgic reasons and not recommended to switch back.
+		oldAnimations = false
+		#The custom crosshair to use for weapons. Go to (Options > Controls > Mouse Settings > Crosshair) in game to change this!
+		crosshair = "minecraft:default"
+		#If enabled, renders a cooldown indicator to make it easier to learn when you fire again.
+		cooldownIndicator = true
+		#Enables the sprinting animation on weapons for better immersion. Disabled by default because of artistic purposes, but restored for those who missed it from MrCrayfish's mod.
+		sprintingAnimation = false
+
+	#Properties relating to particles
+	[client.particle]
+		#The minimum duration in ticks before bullet holes will disappear
+		# Default: 150
+		# Range: > 0
+		bulletHoleLifeMin = 150
+		#The maximum duration in ticks before bullet holes will disappear
+		# Default: 200
+		# Range: > 0
+		bulletHoleLifeMax = 200
+		#The percentage of the maximum life that must pass before particles begin fading away. 0 makes the particles always fade and 1 removes facing completely
+		# Default: 0.98
+		# Range: 0.0 ~ 1.0
+		bulletHoleFadeThreshold = 0.98
+		#If true, blood will will spawn from entities that are hit from a projectile
+		enableBlood = false
+		#The maximum distance impact particles can be seen from the player
+		# Default: 32.0
+		# Range: 0.0 ~ 64.0
+		impactParticleDistance = 32.0
+
+	#Properties relating to controls
+	[client.controls]
+		#A value to multiple the mouse sensitivity by when aiming down weapon sights. Go to (Options > Controls > Mouse Settings > ADS Sensitivity) in game to change this!
+		# Default: 0.75
+		# Range: 0.0 ~ 1.0
+		aimDownSightSensitivity = 0.75
+		#When enabled, switches the shoot and aim controls of weapons. Due to technical reasons, you won't be able to use offhand items if you enable this setting.
+		flipControls = false

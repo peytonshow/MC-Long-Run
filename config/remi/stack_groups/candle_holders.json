@@ -1,0 +1,8 @@
+{
+  "id": "supplementaries:candle_holders",
+  "name": "Candle Holders",
+  "type": "remi:group",
+  "contents": [
+    "#supplementaries:candle_holders"
+  ]
+}

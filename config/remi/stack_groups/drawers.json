@@ -1,0 +1,8 @@
+{
+  "id": "storagedrawers:drawers",
+  "name": "Drawers",
+  "type": "remi:group",
+  "contents": [
+    "#storagedrawers:drawers"
+  ]
+}

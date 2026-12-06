@@ -1,0 +1,8 @@
+{
+  "id": "unusual_furniture:open_riser_stairs",
+  "name": "Open Riser Stairs",
+  "type": "remi:group",
+  "contents": [
+    "#unusual_furniture:open_riser_stairs"
+  ]
+}

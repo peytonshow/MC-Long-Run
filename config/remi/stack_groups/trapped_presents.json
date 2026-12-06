@@ -1,0 +1,8 @@
+{
+  "id": "supplementaries:trapped_presents",
+  "name": "Trapped Presents",
+  "type": "remi:group",
+  "contents": [
+    "#supplementaries:trapped_presents"
+  ]
+}

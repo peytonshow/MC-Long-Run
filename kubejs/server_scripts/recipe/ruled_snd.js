@@ -224,6 +224,7 @@ function handlePane(event, id, log) {
 // =============================================================================
 
 ServerEvents.recipes(event => {
+    
     let allItems = Ingredient.all.itemIds;
 
     let copperCreated = 0;
@@ -255,3 +256,4 @@ ServerEvents.recipes(event => {
     if (log.missPane.length > 0) console.log("[pane no match] " + log.missPane.join(", "));
     if (log.errors.length > 0) console.log("[utopia_recipes errors]\n" + log.errors.join("\n"));
 });
+

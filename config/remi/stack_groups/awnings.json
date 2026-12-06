@@ -1,0 +1,8 @@
+{
+  "id": "supplementaries:awnings",
+  "name": "Awnings",
+  "type": "remi:group",
+  "contents": [
+    "#supplementaries:awnings"
+  ]
+}

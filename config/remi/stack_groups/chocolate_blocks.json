@@ -1,0 +1,8 @@
+{
+  "id": "utopia:chocolate_blocks",
+  "name": "Chocolate Blocks",
+  "type": "remi:group",
+  "contents": [
+    "#utopia:chocolate_blocks"
+  ]
+}

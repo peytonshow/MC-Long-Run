@@ -1,0 +1,8 @@
+{
+  "id": "minecraft:bundles",
+  "name": "Bundles",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:bundles"
+  ]
+}

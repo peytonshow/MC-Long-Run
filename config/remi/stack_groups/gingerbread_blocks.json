@@ -1,0 +1,8 @@
+{
+  "id": "utopia:gingerbread_blocks",
+  "name": "Gingerbread Blocks",
+  "type": "remi:group",
+  "contents": [
+    "#utopia:gingerbread_blocks"
+  ]
+}

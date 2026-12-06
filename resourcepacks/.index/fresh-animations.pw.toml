@@ -1,6 +1,6 @@
 filename = 'FreshAnimations_v1.11.2_1.20+.zip'
 name = 'Fresh Animations'
-side = ''
+side = 'client'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = []
 x-prismlauncher-mc-versions = [

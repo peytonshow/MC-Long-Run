@@ -1,6 +1,6 @@
 [settings]
 	#If enabled, players will be able to reel back rope, bottom to top, when sneak-using with an empty hand on them.
-	enableRopeReeling = true
+	enableRopeReeling = false
 	#A list of dye colors that, when used as the background color of a Canvas Sign, should default to white text when placed.
 	#Dyes: ["white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray", "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"]
 	canvasSignDarkBackgroundList = ["gray", "purple", "blue", "brown", "green", "red", "black"]
@@ -11,7 +11,7 @@
 
 [farming]
 	#Which rope should Tomato Vines leave behind when broken?
-	defaultTomatoVineRope = "farmersdelight:rope"
+	defaultTomatoVineRope = "supplementaries:rope"
 	#If enabled, tomato crops will be able to climb any rope tagged as farmersdelight:ropes. If disabled, this will be restricted to this mod's rope only.
 	#Beware: this will convert these blocks into the block specified in defaultTomatoVineRope.
 	enableTomatoVineClimbingTaggedRopes = true

@@ -1,0 +1,8 @@
+{
+  "id": "c:bookshelves",
+  "name": "Bookshelves",
+  "type": "remi:group",
+  "contents": [
+    "#c:bookshelves"
+  ]
+}

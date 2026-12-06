@@ -48,8 +48,8 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["builtin/add_pack_finders_test","vanilla","fabric","moonlight:merged_pack","mod_resources","file/C4Music_v4.3.zip","file/Create Touch-Ups v1.0.zip","file/Create_Style_Hopper_24_5_29.zip","file/Fancy Crops v1.3.zip","file/Mace Fusion 3.zip","file/Quark VRO.zip","file/Sexy Stev\u0027s Bussin\u0027 Banners.zip","file/Sounds x Create V1.4.zip","file/Supplementaries Rope Redone v2.0.zip","file/cubic-sun-moon-v1.8.5.zip","file/qrafty\u0027s-capitalized-font-3.1.zip","file/§3Fresh §bWeapons \u0026 Tools.zip","file/§bArmor§8-§bReimagined§0_§8[v1.1]§0.zip","scholar:colored_books","scholar:chiseled_bookshelf_colored_books","file/BetterExp.zip","file/Better Chainmail Armor.zip","file/Colourful Leather Armour V2.1.zip","file/Gentler Weather Sounds 2.3.0.zip","mod/oreganized_core:resourcepacks/create_compat","file/CoffeeGUI_1.20.2-26.3_release_v2.2.3.zip","file/ModdedCoffeeGUI_Release_v1.16.0.zip","file/CoffeeGuiAdditions.zip","file/SmoothDrawers_1.21.1_v2.zip","file/Create Storage Drawers.zip","file/C4Music_v4.2.zip","file/3D Muskets 1.2.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FreshCompats_v1.6.zip"]
-incompatibleResourcePacks:["file/Create_Style_Hopper_24_5_29.zip","file/qrafty\u0027s-capitalized-font-3.1.zip","file/BetterExp.zip","file/Create Storage Drawers.zip"]
+resourcePacks:["builtin/add_pack_finders_test","vanilla","fabric","moonlight:merged_pack","mod_resources","file/C4Music_v4.3.zip","file/Create Touch-Ups v1.0.zip","file/Create_Style_Hopper_24_5_29.zip","file/Fancy Crops v1.3.zip","file/Mace Fusion 3.zip","file/Quark VRO.zip","file/Sexy Stev\u0027s Bussin\u0027 Banners.zip","file/Sounds x Create V1.4.zip","file/Supplementaries Rope Redone v2.0.zip","file/cubic-sun-moon-v1.8.5.zip","file/qrafty\u0027s-capitalized-font-3.1.zip","file/§3Fresh §bWeapons \u0026 Tools.zip","file/§bArmor§8-§bReimagined§0_§8[v1.1]§0.zip","scholar:colored_books","scholar:chiseled_bookshelf_colored_books","file/BetterExp.zip","file/Better Chainmail Armor.zip","file/Colourful Leather Armour V2.1.zip","file/Gentler Weather Sounds 2.3.0.zip","mod/oreganized_core:resourcepacks/create_compat","file/CoffeeGUI_1.20.2-26.3_release_v2.2.3.zip","file/CoffeeGuiAdditions.zip","file/ModdedCoffeeGUI_Release_v1.18.0.zip","file/SmoothDrawers_1.21.1_v2.zip","file/Create Storage Drawers.zip","file/C4Music_v4.2.zip","file/3D Muskets 1.2.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FreshCompats_v1.6.zip","file/Clearer Slot Highlight.zip"]
+incompatibleResourcePacks:["file/Create_Style_Hopper_24_5_29.zip","file/qrafty\u0027s-capitalized-font-3.1.zip","file/BetterExp.zip","file/Create Storage Drawers.zip","file/Clearer Slot Highlight.zip"]
 lastServer:
 lang:en_us
 chatVisibility:0
@@ -149,50 +149,10 @@ key_key.scholar.remove_page_left:key.keyboard.unknown
 key_key.scholar.insert_empty_page_right:key.keyboard.unknown
 key_key.scholar.remove_page_right:key.keyboard.unknown
 key_key.reliable_gliders.deploy:key.keyboard.unknown
-key_key.push_to_talk:key.keyboard.unknown
-key_key.whisper:key.keyboard.unknown
-key_key.mute_microphone:key.keyboard.unknown
-key_key.disable_voice_chat:key.keyboard.unknown
-key_key.hide_icons:key.keyboard.unknown
-key_key.voice_chat:key.keyboard.n
-key_key.voice_chat_settings:key.keyboard.unknown
-key_key.voice_chat_group:key.keyboard.unknown
-key_key.voice_chat_toggle_recording:key.keyboard.unknown
-key_key.voice_chat_adjust_volumes:key.keyboard.unknown
 key_key.trade_cycling.cycle_trades:key.keyboard.c
-key_gui.xaero_minimap_settings:key.keyboard.unknown
-key_gui.xaero_minimap_server_profiles:key.keyboard.unknown
-key_gui.xaero_zoom_in:key.keyboard.unknown
-key_gui.xaero_zoom_out:key.keyboard.unknown
-key_gui.xaero_new_waypoint:key.keyboard.unknown
-key_gui.xaero_waypoints_key:key.keyboard.unknown
-key_gui.xaero_enlarge_map:key.keyboard.unknown
-key_gui.xaero_toggle_map:key.keyboard.unknown
-key_gui.xaero_toggle_waypoints:key.keyboard.unknown
-key_gui.xaero_toggle_map_waypoints:key.keyboard.unknown
-key_gui.xaero_toggle_slime:key.keyboard.unknown
-key_gui.xaero_toggle_grid:key.keyboard.unknown
-key_gui.xaero_instant_waypoint:key.keyboard.unknown
-key_gui.xaero_switch_waypoint_set:key.keyboard.unknown
-key_gui.xaero_display_all_sets:key.keyboard.unknown
-key_gui.xaero_toggle_light_overlay:key.keyboard.unknown
-key_gui.xaero_toggle_entity_radar:key.keyboard.unknown
-key_gui.xaero_reverse_entity_radar:key.keyboard.unknown
-key_gui.xaero_toggle_manual_cave_mode:key.keyboard.unknown
-key_gui.xaero_alternative_list_players:key.keyboard.unknown
-key_gui.xaero_toggle_tracked_players_on_map:key.keyboard.unknown
-key_gui.xaero_toggle_tracked_players_in_world:key.keyboard.unknown
-key_gui.xaero_toggle_pac_chunk_claims:key.keyboard.unknown
 key_gnetum.config.keyMapping:key.keyboard.end
 key_key.smooth_freecam.toggle:key.keyboard.f4
 key_key.smooth_freecam.toggle_control:key.keyboard.unknown
-key_gui.xaero_open_map:key.keyboard.m
-key_gui.xaero_open_settings:key.keyboard.unknown
-key_gui.xaero_world_map_server_settings:key.keyboard.unknown
-key_gui.xaero_map_zoom_in:key.keyboard.unknown
-key_gui.xaero_map_zoom_out:key.keyboard.unknown
-key_gui.xaero_quick_confirm:key.keyboard.unknown
-key_gui.xaero_toggle_dimension:key.keyboard.unknown
 key_placebo.toggleTrails:key.keyboard.keypad.9
 key_placebo.toggleWings:key.keyboard.keypad.8
 key_key.carry.desc:key.keyboard.unknown
@@ -207,8 +167,11 @@ key_key.simple_music_control.next_music_track:key.keyboard.unknown
 key_key.simple_music_control.toggle_music:key.keyboard.unknown
 key_key.easybuilding.show_grid:key.keyboard.left.alt
 key_key.kubejs.kubedex:key.keyboard.k
-key_key.reliable_remover.emi_delete:key.keyboard.unknown
+key_key.reliable_remover.emi_delete:key.keyboard.delete
 key_key.reliable_remover.jei_delete:key.keyboard.unknown
+key_key.cgm.reload:key.keyboard.r
+key_key.cgm.unload:key.keyboard.u
+key_key.cgm.attachments:key.keyboard.z
 key_artifacts.key.helium_flamingo.activate:key.keyboard.unknown
 key_artifacts.key.charm_of_shrinking.toggle:key.keyboard.unknown
 key_artifacts.key.charm_of_sinking.toggle:key.keyboard.unknown

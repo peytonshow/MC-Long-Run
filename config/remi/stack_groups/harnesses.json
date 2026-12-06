@@ -1,0 +1,8 @@
+{
+  "id": "minecraft:harnesses",
+  "name": "Harnesses",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:harnesses"
+  ]
+}

@@ -17,6 +17,7 @@ global.createBlockset = (event, id, opts) => {
     if (resistance !== undefined) b.resistance(resistance)
     if (requiresTool) b.requiresTool(true)
     b.tagItem('utopia:decor')
+    b.tagItem('utopia:decor/nonfunctional')
 
     // Array = every piece; object = per piece, e.g. { wall: ['minecraft:walls'] }
     ;(Array.isArray(tags) ? tags : (tags && tags[type]) || []).forEach(t => b.tagBlock(t))

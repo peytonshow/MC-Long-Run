@@ -1,0 +1,8 @@
+{
+  "id": "minecraft:lightning_rods",
+  "name": "Lightning Rods",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:lightning_rods"
+  ]
+}

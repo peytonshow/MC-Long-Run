@@ -1,0 +1,8 @@
+{
+  "id": "utopia:burlap",
+  "name": "Burlap",
+  "type": "remi:group",
+  "contents": [
+    "#utopia:burlap"
+  ]
+}

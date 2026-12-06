@@ -1,0 +1,8 @@
+{
+  "id": "utopia:tables",
+  "name": "Tables",
+  "type": "remi:group",
+  "contents": [
+    "#utopia:tables"
+  ]
+}

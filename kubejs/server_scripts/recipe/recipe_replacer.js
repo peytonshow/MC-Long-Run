@@ -1,4 +1,12 @@
 ServerEvents.recipes(event => {
+
+
+    // Replace minecraft:copper_nugget with create:copper_nugget in all recipe inputs
+    // SUPER IMPORTANT i think. actually i have no idea
+    event.replaceInput({}, 'minecraft:copper_nugget', 'create:copper_nugget')
+
+    event.replaceInput({}, 'farmersdelight:rope', 'supplementaries:rope')
+
     event.replaceInput( {
             input: 'minecraft:diamond',
             not: [

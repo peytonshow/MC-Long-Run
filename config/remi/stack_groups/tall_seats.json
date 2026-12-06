@@ -1,0 +1,8 @@
+{
+  "id": "createadditionallogistics:tall_seats",
+  "name": "Tall Seats",
+  "type": "remi:group",
+  "contents": [
+    "#createadditionallogistics:tall_seats"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "minecraft:cushions",
+  "name": "Cushions",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:cushions"
+  ]
+}

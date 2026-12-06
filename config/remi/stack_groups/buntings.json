@@ -1,0 +1,8 @@
+{
+  "id": "supplementaries:buntings",
+  "name": "Buntings",
+  "type": "remi:group",
+  "contents": [
+    "#supplementaries:buntings"
+  ]
+}

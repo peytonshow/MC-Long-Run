@@ -1,0 +1,8 @@
+{
+  "id": "minecraft:bookshelf_books",
+  "name": "Bookshelf Books",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:bookshelf_books"
+  ]
+}

@@ -1,4 +1,4 @@
-[
+.[
   {
     "action": "remove",
     "mod": ["quark"],
@@ -22,10 +22,10 @@
   {
     "action": "remove",
     "items": [
+      "parcool:zipline_rope",
+      "quark:rope_coil",
+      "farmersdelight:rope",
       "minecraft:copper_nugget",
-      "oreganized:sturdy_button",
-      "oreganized:sturdy_lever",
-      "oreganized:bush_hammer",
       "quark:polished_calcite",
       "quark:polished_calcite_stairs",
       "quark:polished_calcite_slab",

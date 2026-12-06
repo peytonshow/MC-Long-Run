@@ -1,0 +1,8 @@
+{
+  "id": "nirvana:smoking_item",
+  "name": "Smoking Items",
+  "type": "remi:group",
+  "contents": [
+    "#nirvana:smoking_item"
+  ]
+}

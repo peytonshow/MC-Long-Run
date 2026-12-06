@@ -289,7 +289,7 @@
 		trapped_present = true
 
 	[functional.flax]
-		enabled = true
+		enabled = false
 		wild_flax = true
 
 	[functional.lumisene]

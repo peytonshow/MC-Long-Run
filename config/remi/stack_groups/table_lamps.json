@@ -1,0 +1,8 @@
+{
+  "id": "utopia:table_lamps",
+  "name": "Table Lamps",
+  "type": "remi:group",
+  "contents": [
+    "#utopia:table_lamps"
+  ]
+}

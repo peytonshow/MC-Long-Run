@@ -1,0 +1,8 @@
+{
+  "id": "utopia:ceiling_lamps",
+  "name": "Ceiling Lamps",
+  "type": "remi:group",
+  "contents": [
+    "#utopia:ceiling_lamps"
+  ]
+}

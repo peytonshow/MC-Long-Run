@@ -1,0 +1,8 @@
+{
+  "id": "c:ladders",
+  "name": "Ladders",
+  "type": "remi:group",
+  "contents": [
+    "#c:ladders"
+  ]
+}

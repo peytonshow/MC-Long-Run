@@ -1,0 +1,8 @@
+{
+  "id": "c:chests/trapped",
+  "name": "Trapped Chests",
+  "type": "remi:group",
+  "contents": [
+    "#c:chests/trapped"
+  ]
+}

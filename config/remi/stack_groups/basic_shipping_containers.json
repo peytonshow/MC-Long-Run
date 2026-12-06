@@ -1,0 +1,8 @@
+{
+  "id": "create_vibrant_vaults:basic_shipping_containers",
+  "name": "Basic Shipping Containers",
+  "type": "remi:group",
+  "contents": [
+    "#create_vibrant_vaults:basic_shipping_containers"
+  ]
+}

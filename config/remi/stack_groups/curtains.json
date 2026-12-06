@@ -1,0 +1,8 @@
+{
+  "id": "unusual_furniture:curtain",
+  "name": "Curtains",
+  "type": "remi:group",
+  "contents": [
+    "#unusual_furniture:curtain"
+  ]
+}

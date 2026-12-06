@@ -1,0 +1,18 @@
+[server]
+	#If true, enables camera recoil when firing a weapon
+	enableCameraRecoil = true
+	#The maximum amount of cooldown time remaining before the server will accept another shoot packet from a client. This allows for a litle slack since the server may be lagging
+	# Default: 0
+	# Range: 75 ~ 1000
+	cooldownThreshold = 75
+
+	#Audio properties
+	[server.audio]
+		#The maximum distance weapons can be heard by players.
+		# Default: 100.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		gunShotMaxDistance = 100.0
+		#The maximum distance reloading can be heard by players.
+		# Default: 24.0
+		# Range: 0.0 ~ 1.7976931348623157E308
+		reloadMaxDistance = 24.0

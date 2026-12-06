@@ -1,0 +1,8 @@
+{
+  "id": "supplementaries:way_signs",
+  "name": "Way Sign",
+  "type": "remi:group",
+  "contents": [
+    "#supplementaries:way_signs"
+  ]
+}

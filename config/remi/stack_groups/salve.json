@@ -1,0 +1,8 @@
+{
+  "id": "nirvana:herbal_salve",
+  "name": "Herbal Salve",
+  "type": "remi:group",
+  "contents": [
+    "nirvana:herbal_salve"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "utopia:waxed_concrete_powder",
+  "name": "Waxed Concrete Powder",
+  "type": "remi:group",
+  "contents": [
+    "#utopia:waxed_concrete_powder"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "create_vibrant_vaults:frogports",
+  "name": "Frogports",
+  "type": "remi:group",
+  "contents": [
+    "#create_vibrant_vaults:frogports"
+  ]
+}

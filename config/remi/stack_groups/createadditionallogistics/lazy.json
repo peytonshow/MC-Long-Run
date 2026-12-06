@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "createadditionallogistics:lazy",
+  "tag": "createadditionallogistics:lazy",
+  "registry": "minecraft:item",
+  "enabled": true
+}

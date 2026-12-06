@@ -111,7 +111,7 @@
 	"More Mud Blocks" = true
 	"More Potted Plants" = true
 	"Nether Brick Fence Gate" = true
-	"Rainbow Lamps" = false
+	"Rainbow Lamps" = true
 	"Raw Metal Bricks" = true
 	Rope = false
 	"Shear Vines" = true
@@ -336,10 +336,10 @@
 	"Bottled Cloud" = true
 	"Color Runes" = true
 	"Endermosh Music Disc" = true
-	"Parrot Eggs" = true
+	"Parrot Eggs" = false
 	"Pathfinder Maps" = true
 	Pickarang = true
-	"Seed Pouch" = true
+	"Seed Pouch" = false
 	"Skull Pikes" = false
 	"Slime In A Bucket" = true
 	"Torch Arrow" = true
@@ -525,7 +525,7 @@
 	"More Banner Layers" = true
 	"More Note Block Sounds" = true
 	"More Villagers" = true
-	"No Durability On Cosmetics" = true
+	"No Durability On Cosmetics" = false
 	"Pat The Dogs" = true
 	"Petals On Water" = true
 	"Pig Litters" = true
@@ -770,7 +770,7 @@
 	"Azalea Wood" = true
 	"Big Stone Clusters" = true
 	#(Trumpet Trees)
-	"Blossom Trees" = true
+	"Blossom Trees" = false
 	"Cherry Grove Water Petals" = true
 	"Chorus Vegetation" = true
 	Corundum = false

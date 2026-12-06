@@ -1,0 +1,8 @@
+{
+  "id": "supplementaries:sconces",
+  "name": "Sconces",
+  "type": "remi:group",
+  "contents": [
+    "#supplementaries:sconces"
+  ]
+}

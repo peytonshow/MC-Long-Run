@@ -1,0 +1,8 @@
+{
+  "id": "createadditionallogistics:short_seats",
+  "name": "Short Seats",
+  "type": "remi:group",
+  "contents": [
+    "#createadditionallogistics:short_seats"
+  ]
+}

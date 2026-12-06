@@ -1,0 +1,8 @@
+{
+  "id": "unusual_furniture:carved_planks",
+  "name": "Carved Planks",
+  "type": "remi:group",
+  "contents": [
+    "#unusual_furniture:carved_planks"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "unusual_furniture:pot",
+  "name": "Pots",
+  "type": "remi:group",
+  "contents": [
+    "#unusual_furniture:pot"
+  ]
+}

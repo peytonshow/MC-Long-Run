@@ -1,0 +1,8 @@
+{
+  "id": "c:chests",
+  "name": "Chests",
+  "type": "remi:group",
+  "contents": [
+    "#c:chests"
+  ]
+}

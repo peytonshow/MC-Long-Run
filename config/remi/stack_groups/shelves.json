@@ -1,0 +1,8 @@
+{
+  "id": "minecraft:wooden_shelves",
+  "name": "Shelves",
+  "type": "remi:group",
+  "contents": [
+    "#minecraft:wooden_shelves"
+  ]
+}

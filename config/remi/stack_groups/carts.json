@@ -1,0 +1,8 @@
+{
+  "id": "utopia:carts",
+  "name": "Carts",
+  "type": "remi:group",
+  "contents": [
+    "#utopia:carts"
+  ]
+}

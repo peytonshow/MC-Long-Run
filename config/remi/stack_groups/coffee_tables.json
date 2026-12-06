@@ -1,0 +1,8 @@
+{
+  "id": "utopia:coffee_tables",
+  "name": "Coffee Tables",
+  "type": "remi:group",
+  "contents": [
+    "#utopia:coffee_tables"
+  ]
+}

@@ -123,7 +123,6 @@ function replaceRecipe(event, filter, ...adders) {
 ServerEvents.recipes(event => {
 
     // Removal. For replacements use the function above, nerd
-
     event.remove({ input: 'minecraft:wheat', output: 'minecraft:bread' })
     event.remove({ input: 'minecraft:soul_campfire', type: 'minecraft:crafting_shaped' })
     event.remove({ output: 'oreganized:glance' })
@@ -131,6 +130,7 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'minecraft:beetroot_soup', type: 'minecraft:crafting_shapeless' })
     event.remove({ output: 'minecraft:cookie' })
     event.remove({ output: 'royalvariations:royal_bow' })
+    event.remove({ output: 'supplementaries:flax_seeds' })
 
     event.shaped(
         Item.of('utopia:hammer'), [
@@ -273,9 +273,18 @@ ServerEvents.recipes(event => {
         ], 'minecraft:sugar_cane')
     )
 
-    // Replace minecraft:copper_nugget with create:copper_nugget in all recipe inputs
-    // SUPER IMPORTANT i think. actually i have no idea
-    event.replaceInput({}, 'minecraft:copper_nugget', 'create:copper_nugget')
+    replaceRecipe(event, { input: 'minecraft:wheat', output: 'create:wheat_flour' },
+        () => event.recipes.create.milling([
+            CreateItem.of('create:wheat_flour'),
+            CreateItem.of('2x create:wheat_flour', 0.25),
+            CreateItem.of('farmersdelight:straw', 0.1),
+        ], 'minecraft:wheat'),
+        () => event.recipes.create.crushing([
+            CreateItem.of('create:wheat_flour'),
+            CreateItem.of('farmersdelight:straw', 0.75)
+        ], 'minecraft:wheat')
+    )
+
 
 
     //  Fermenting
@@ -336,6 +345,7 @@ ServerEvents.recipes(event => {
         ], {
             A: '#utopia:burlap'
     }))
+    event.replaceInput({ not: [{ output: 'supplementaries:flax_block' },]}, 'supplementaries:flax', 'nirvana:hemp')
 
     // Fiber
     replaceRecipe(event, { output: 'farmersdelight:canvas'},
@@ -379,10 +389,10 @@ ServerEvents.recipes(event => {
     event.replaceInput({}, '#c:doughs', '#c:foods/dough')
     event.campfireCooking('minecraft:cookie', 'utopia:cookie_dough').xp(0.05).cookingTime(200)
     event.campfireCooking('utopia:roasted_seeds', [
-        'minecraft:wheat_seeds', 'minecraft:melon_seeds','minecraft:pumpkin_seeds','minecraft:beetroot_seeds','supplementaries:flax_seeds','farmersdelight:tomato_seeds', 'utopia:mixed_seeds'
+        'minecraft:wheat_seeds', 'minecraft:melon_seeds','minecraft:pumpkin_seeds','minecraft:beetroot_seeds','farmersdelight:tomato_seeds', 'utopia:mixed_seeds'
     ]).xp(0.05).cookingTime(200)
     event.recipes.create.milling([
-        CreateItem.of('supplementaries:flax_seeds', 0.25),
+        CreateItem.of('nirvana:hemp_seeds', 0.01),
         CreateItem.of('farmersdelight:tomato_seeds', 0.25),
         CreateItem.of('farmersdelight:rice_panicle', 0.1),
         CreateItem.of('minecraft:beetroot_seeds', 0.04),
